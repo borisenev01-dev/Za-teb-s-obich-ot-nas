@@ -24,12 +24,6 @@ function openGift() {
 }
 document.getElementById("open").addEventListener("click", openGift);
 document.getElementById("envelope").addEventListener("click", openGift);
-document.querySelectorAll(".photo").forEach((p) =>
-  p.addEventListener("click", () => {
-    let on = p.classList.toggle("active");
-    p.setAttribute("aria-expanded", String(on));
-  }),
-);
 const letterButton = document.getElementById("letterButton"),
   letter = document.getElementById("letterContent");
 letterButton.addEventListener("click", () => {
@@ -40,7 +34,10 @@ letterButton.addEventListener("click", () => {
   if (show) letter.scrollIntoView({ behavior: reduced.matches ? "auto" : "smooth", block: "start" });
 });
 document.getElementById("celebrate").addEventListener("click", () => {
-  if (reduced.matches) return;
+  if (reduced.matches) {
+    document.getElementById("hug").textContent = "Прегръщаме те силно! ♥";
+    return;
+  }
   for (let i = 0; i < 50; i++) {
     const p = document.createElement("span");
     p.className = "confetti";
