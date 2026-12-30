@@ -50,3 +50,8 @@ document.getElementById("celebrate").addEventListener("click", () => {
     setTimeout(() => p.remove(), 3300);
   }
 });
+// Only one video plays at a time.
+const clips = document.querySelectorAll(".clip video");
+clips.forEach((v) =>
+  v.addEventListener("play", () => clips.forEach((other) => other !== v && other.pause())),
+);

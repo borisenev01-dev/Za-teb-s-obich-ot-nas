@@ -32,4 +32,4 @@ Progress is stored in the browser (`localStorage`), so it does not follow you to
 
 ## Birthday page
 
-`za-teb/` holds a separate, self-contained page in Bulgarian ("За теб, с обич от нас"). It shares nothing with the study site. With GitHub Pages on, it is served at `/za-teb/`. Text is in `za-teb/index.html`, styling in `za-teb/style.css`, behaviour in `za-teb/script.js`.
+`za-teb/` holds a separate, self-contained page in Bulgarian ("За теб, с обич от нас"). It shares nothing with the study site. It is hosted outside GitHub. The family videos live in `za-teb/media/`, which is ignored by git on purpose: never commit them. Text is in `za-teb/index.html`, styling in `za-teb/style.css`, behaviour in `za-teb/script.js`.
