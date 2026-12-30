@@ -33,23 +33,6 @@ letterButton.addEventListener("click", () => {
   letterButton.textContent = show ? "Затвори писмото" : "Отвори писмото";
   if (show) letter.scrollIntoView({ behavior: reduced.matches ? "auto" : "smooth", block: "start" });
 });
-document.getElementById("celebrate").addEventListener("click", () => {
-  if (reduced.matches) {
-    document.getElementById("hug").textContent = "Прегръщаме те силно! ♥";
-    return;
-  }
-  for (let i = 0; i < 50; i++) {
-    const p = document.createElement("span");
-    p.className = "confetti";
-    p.textContent = ["♥", "✧", "✦"][i % 3];
-    p.setAttribute("aria-hidden", "true");
-    p.style.left = Math.random() * 100 + "vw";
-    p.style.animationDelay = Math.random() * 0.7 + "s";
-    p.style.color = ["#bb6a7e", "#d0a45f", "#e4abae"][i % 3];
-    document.body.append(p);
-    setTimeout(() => p.remove(), 3300);
-  }
-});
 // Only one video plays at a time.
 const clips = document.querySelectorAll(".clip video");
 clips.forEach((v) =>

@@ -511,19 +511,6 @@ h3 {
 .final h2 {
   color: #f5d3a2;
 }
-.final p {
-  margin: 13px auto 28px;
-  max-width: 460px;
-  color: #f4dfd9;
-}
-.final .hug {
-  margin: 22px auto 0;
-  font-style: italic;
-  color: #f5d3a2;
-}
-.final .hug:empty {
-  display: none;
-}
 .footer {
   margin-top: 28px;
   color: #e6c3a0;
@@ -531,20 +518,6 @@ h3 {
     0.8rem system-ui,
     sans-serif;
   letter-spacing: 0.12em;
-}
-.confetti {
-  position: fixed;
-  z-index: 20;
-  pointer-events: none;
-  animation: fall 2.4s linear forwards;
-  top: -35px;
-  font-size: 22px;
-}
-@keyframes fall {
-  to {
-    transform: translateY(112vh) rotate(350deg);
-    opacity: 0;
-  }
 }
 @media (max-width: 600px) {
   .hero {
