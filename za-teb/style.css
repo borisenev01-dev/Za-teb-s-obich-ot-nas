@@ -374,7 +374,7 @@ h3 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 36px 48px;
+  gap: 36px;
   text-align: center;
   box-shadow: 0 14px 30px #633e3526;
   position: relative;
@@ -392,9 +392,11 @@ h3 {
 }
 .clip {
   margin: 0;
-  width: min(100%, 320px);
+  flex: 1 1 240px;
+  max-width: 320px;
 }
 .clip h3 {
+  font-size: 1.4rem;
   margin: 0 0 14px;
 }
 .clip video {
