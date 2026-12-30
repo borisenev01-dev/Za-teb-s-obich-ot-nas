@@ -406,65 +406,40 @@ h3 {
   border: 1px solid #ebc88e66;
   border-radius: 6px;
 }
-.memories {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  align-items: start;
+/* Photos keep their proportions: each grows by its ratio, so a row shares one height. */
+.album {
+  --row: 330px;
+  margin-top: 44px;
+  text-align: center;
 }
-.photo {
-  border: 0;
-  background: #fff9f0;
-  padding: 12px 12px 22px;
-  box-shadow: 0 8px 18px #7f514622;
-  transform: rotate(-2deg);
-  width: 100%;
-  text-align: left;
-  color: var(--ink);
+.album h3 {
+  font-style: italic;
+}
+.album p {
+  max-width: 620px;
+  margin: 8px auto 20px;
+  color: var(--muted);
+}
+.photos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+.photos img {
+  flex: var(--r) 1 calc(var(--r) * var(--row));
+  min-width: 0;
+  height: auto;
+  aspect-ratio: var(--r);
+  object-fit: cover;
+  border: 7px solid #fff9f0;
   border-radius: 3px;
-  transition: all 0.25s;
+  box-shadow: 0 8px 18px #7f514622;
 }
-.photo:nth-child(2) {
-  transform: rotate(2deg);
-}
-.photo:nth-child(3) {
-  transform: rotate(-1deg);
-}
-.photo:hover {
-  transform: rotate(0) translateY(-4px);
-}
-.slot {
-  aspect-ratio: 1.06;
-  background: radial-gradient(ellipse at top, #f3dfc5, #d8b8b2);
-  display: grid;
-  place-items: center;
-  text-align: center;
-  color: #855762;
-  position: relative;
-  overflow: hidden;
-}
-.slot .symbol {
-  font-size: 3.3rem;
-}
-.photo:nth-child(2) .slot {
-  background: linear-gradient(145deg, #dec9b8, #e8d6ac);
-}
-.photo:nth-child(3) .slot {
-  background: linear-gradient(145deg, #d7bfc6, #f3d9cd);
-}
-.photo strong {
-  display: block;
-  font:
-    normal italic 1.15rem "Lora",
-    Georgia,
-    serif;
-  text-align: center;
-  padding: 11px 0 0;
-}
-.photo .desc {
-  font-size: 1rem;
-  margin: 10px 3px 0;
-  display: block;
+@media (max-width: 900px) {
+  .album {
+    --row: 240px;
+  }
 }
 .note {
   max-width: 720px;
@@ -591,14 +566,11 @@ h3 {
   .envelope {
     width: min(230px, 65vw);
   }
-  .memories {
-    grid-template-columns: 1fr;
-    gap: 24px;
-    max-width: 340px;
-    margin: auto;
+  .album {
+    --row: 62vw;
   }
-  .slot {
-    aspect-ratio: 1.4;
+  .photos {
+    gap: 10px;
   }
   .section {
     margin-top: 48px;
