@@ -367,6 +367,7 @@ h3 {
   max-width: 620px;
 }
 .video {
+  margin-top: 26px;
   background: radial-gradient(ellipse at 50% 0%, #805260, #392332 70%);
   color: #fff4e8;
   padding: 40px 32px 44px;
