@@ -29,3 +29,7 @@ In the repository, go to **Settings → Pages**, choose **Deploy from a branch**
 To change or add content, edit `js/data.js`. Maths is LaTeX between `$...$`; in this file each backslash is written twice (`\\frac`).
 
 Progress is stored in the browser (`localStorage`), so it does not follow you to another device.
+
+## Birthday page
+
+`za-teb/` holds a separate, self-contained page in Bulgarian ("За теб, с обич от нас"). It shares nothing with the study site. With GitHub Pages on, it is served at `/za-teb/`. Text is in `za-teb/index.html`, styling in `za-teb/style.css`, behaviour in `za-teb/script.js`.
